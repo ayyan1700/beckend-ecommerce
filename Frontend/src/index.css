@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Fade Up Animation */
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(50px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeUp {
+  animation: fadeUp 1s forwards;
+}
+.animate-fadeUp.delay-200 {
+  animation-delay: 0.2s;
+}
+
+/* Floating Animations */
+@keyframes floatingSlow {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+@keyframes floatingMedium {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-30px); }
+  100% { transform: translateY(0px); }
+}
+@keyframes floatingFast {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-40px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-floating-slow {
+  animation: floatingSlow 6s ease-in-out infinite;
+}
+.animate-floating-medium {
+  animation: floatingMedium 5s ease-in-out infinite;
+}
+.animate-floating-fast {
+  animation: floatingFast 4s ease-in-out infinite;
+}
